@@ -1,0 +1,8 @@
+2024-01-15 10:00:01 [ERROR] docker: Error response from daemon: driver failed programming external connectivity on endpoint redis-cache: Bind for 0.0.0.0:6379 failed: port is already allocated
+2024-01-15 10:01:30 [WARN]  docker: container "mysql-db" health check failed: exit code 1 - 3 consecutive failures
+2024-01-15 10:02:00 [ERROR] kernel: Out of memory: Kill process 9821 (java) score 892 or sacrifice child
+2024-01-15 10:02:01 [ERROR] kernel: Killed process 9821 (java) total-vm:4194304kB, anon-rss:3145728kB, file-rss:0kB
+2024-01-15 10:03:15 [ERROR] docker: container "app-server" exited with code 137
+2024-01-15 10:05:00 [WARN]  dockerd: failed to write to container log: write /var/lib/docker/containers/abc123/abc123-json.log: no space left on device
+2024-01-15 10:06:30 [ERROR] docker: Error response from daemon: network bridge not found
+2024-01-15 10:08:00 [ERROR] dockerd: Handler for POST /v1.41/containers/create returned error: conflict: unable to create container "nginx-proxy": Conflict. The container name "/nginx-proxy" is already in use

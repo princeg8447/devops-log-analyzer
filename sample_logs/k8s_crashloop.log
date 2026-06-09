@@ -1,0 +1,9 @@
+2024-01-15T09:00:01Z WARN  kubelet pod "payment-service-7d9f8b-xkq2p" is restarting, count: 5
+2024-01-15T09:00:05Z ERROR kubelet Failed to pull image "payment-service:v2.3.1": rpc error: code = Unknown desc = failed to pull and unpack image: failed to resolve reference: unauthorized: authentication required
+2024-01-15T09:01:00Z FATAL kubelet pod "payment-service-7d9f8b-xkq2p" container "payment-service" OOMKilled: Container exceeded memory limit of 512Mi
+2024-01-15T09:01:10Z ERROR kube-scheduler 0/3 nodes are available: 3 Insufficient cpu. preemption: 0/3 nodes are available: 3 No preemption victims found for incoming pod
+2024-01-15T09:02:30Z ERROR kubelet Liveness probe failed: HTTP probe failed with statuscode: 503 for pod "auth-service-5c7b9d-mnp3q"
+2024-01-15T09:05:00Z WARN  kube-proxy iptables command exited with status 4: iptables: No chain/target/match by that name
+2024-01-15T09:07:15Z ERROR etcd leader changed: raft: proposal dropped (leader transfer to 3 is in progress)
+2024-01-15T09:10:00Z FATAL kubelet pod "database-primary-0" container "postgres" exited with code 137: OOMKilled
+2024-01-15T09:12:45Z ERROR kube-apiserver unable to reach etcd: context deadline exceeded

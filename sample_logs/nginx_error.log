@@ -1,0 +1,8 @@
+2024-01-15 08:12:03 [error] 1234#1234: *1 connect() failed (111: Connection refused) while connecting to upstream, client: 192.168.1.10, server: api.example.com, request: "GET /api/health HTTP/1.1", upstream: "http://127.0.0.1:8080/api/health"
+2024-01-15 08:12:05 [warn] 1234#1234: *2 upstream server temporarily disabled while connecting to upstream, client: 192.168.1.11, server: api.example.com
+2024-01-15 08:13:10 [error] 1234#1234: *3 no live upstreams while connecting to upstream, client: 192.168.1.12, server: api.example.com, request: "POST /api/users HTTP/1.1"
+2024-01-15 08:15:00 [crit] 1234#1234: *4 SSL_do_handshake() failed (SSL: error:14094416:SSL routines:ssl3_read_bytes:sslv3 alert certificate unknown) while SSL handshaking
+2024-01-15 08:20:33 [error] 1234#1234: open() "/var/www/html/favicon.ico" failed (13: Permission denied), client: 10.0.0.5
+2024-01-15 08:22:01 [warn] 1234#1234: *5 upstream response timeout (110: Connection timed out) while reading upstream, client: 192.168.1.15, upstream: "http://127.0.0.1:8080/api/data"
+2024-01-15 08:25:45 [error] 1234#1234: *6 limiting requests, excess: 12.680 by zone "api_limit", client: 203.0.113.42
+2024-01-15 08:30:00 [crit] 1234#1234: worker process 5678 exited on signal 11 (core dumped)
